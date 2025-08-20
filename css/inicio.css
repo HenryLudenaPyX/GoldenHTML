@@ -10,6 +10,10 @@ body {
     color: white;
     width: 18rem;
 }
+
+.barra-izq div{
+    padding-left: 0.6rem;
+}
 /* Menú de barra izquierda */
 .menu div:nth-child(n){
     display: flex;
@@ -22,29 +26,63 @@ body {
     margin-left: 0.1rem;
 }
             /* BUSQUEDA */
-.busqueda div:nth-child(n){
-    background-color: red;
+
+.busqueda div:nth-child(1){
+    background-color: rgb(178, 175, 175);
     display: flex;
     align-items: center;
+    width: 10%;
+    border-radius: 10px;
+    width: 95%;
+    padding: 0.6rem;
 }
 
 .busqueda input{
-    background-color: gray;
     display: flex;
     border-radius: 10px;
     border: none;
-    margin: 0.4rem 0rem 0.4rem 2rem;
-    padding: 0.8rem 25rem 0.8rem 0.6rem;
-
-}
-
-.barra-busqueda input::placeholder{
-    color: white;
+    width: 100%;
+    margin: 0.1rem;
+    background-color: rgb(178, 175, 175);
+    font-size: large;
+    padding-left: 1rem;
 }
 
 .busqueda{
-    background-color: rgb(150, 146, 146);
+    width: 50%;
+    padding: 1rem 0rem 0.5rem 2rem;
 }
+
+.info{
+    display: flex;
+    gap: 2.5rem;
+    padding-top: 0.8rem;
+    margin: 0rem;
+}
+
+.info p{
+    margin: 0.2rem;
+}
+
+.info div:nth-child(2) i{
+    margin-left: 1.4rem;
+}
+
+.barra-busqueda{
+    background-color: rgb(150, 146, 146);
+    display: flex;
+    gap: 34rem;
+}
+
+.barra-busqueda i{
+    padding-left: 0.4rem;
+}
+
+.barra-busqueda input::placeholder{
+    color: rgb(71, 69, 69);
+}
+
+
             /* VENTANA DE HISTORIAS */
 .ventana-principal{
     background-color: rgb(222, 220, 220);
